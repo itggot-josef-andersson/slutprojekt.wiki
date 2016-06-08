@@ -10,3 +10,15 @@ Ola ‘Ollarn’ Ollasson,19 år gammal och går teknik-IT på IT-gymnasiet. Han
 
 ## Scenarios
 Ola är glad att han inte längre behöver gå direkt ner till IT-avdelningen när han har problem med sin dator utan istället kan hitta dom flesta svaren på ITG helpdesk.
+
+## Mockup
+Hem (startsidan/informationssidan):
+![Hem](https://github.com/itggot-josef-andersson/slutprojekt/raw/master/20160608_114529.jpg)
+
+Vanliga frågor (FAQ):
+![FAQ](https://github.com/itggot-josef-andersson/slutprojekt/raw/master/20160608_114523.jpg)
+
+Ställ en fråga (ask):
+
+## Revidering
+Under projektets gång så har designen på sidan 
