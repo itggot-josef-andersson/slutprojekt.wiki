@@ -13,12 +13,13 @@ Ola är glad att han inte längre behöver gå direkt ner till IT-avdelningen n�
 
 ## Mockup
 Hem (startsidan/informationssidan):
-![Hem](https://github.com/itggot-josef-andersson/slutprojekt/raw/master/20160608_114529.jpg)
+![/](https://github.com/itggot-josef-andersson/slutprojekt/raw/master/20160608_114529.jpg)
 
 Vanliga frågor (FAQ):
-![FAQ](https://github.com/itggot-josef-andersson/slutprojekt/raw/master/20160608_114523.jpg)
+![/faq](https://github.com/itggot-josef-andersson/slutprojekt/raw/master/20160608_114523.jpg)
 
 Ställ en fråga (ask):
+![/ask](https://github.com/itggot-josef-andersson/slutprojekt/raw/master/20160608_114536.jpg)
 
 ## Revidering
-Under projektets gång så har designen på sidan 
+Under projektets gång så har designen på sidan ändrats lite grann men inte avsevärt mycket. Själva strukturen på layouten är fortfarande densamma med en "menyrad" samt loggan längst upp på sidan och sedan en vid box i mitten av sidan där sidans innehåll finns. Menyraden var tänkt att ligga bredvid loggan förut men har flyttats ner istället då det ser bättre ut. Logga in knappen var tänkt som en liten dropdown-låda uppe i högra hörnet men ersattes med en knapp i menyraden eftersom menyraden innan kändes lite tom. Färgerna som har används är samma som vid planeringen. Baksidan har ersatts med en bild istället för en fast färg för att få lite mer liv i sidan. Istället för att en användare 'User' i databasen har en boolean 'admin' för att hålla reda på om dom är admin eller inte så är användare uppdelat i 'User' och 'AdminUser'.
